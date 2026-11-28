@@ -76,7 +76,7 @@ ShareXP = {
 		end)
 
 		self.frame:HookScript("OnShow", function(self)
-			self:RefreshList()
+			ShareXP:RefreshList()
 		end)
 	end,
 	CreateFont = function(self, parent, size)
